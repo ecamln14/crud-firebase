@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757036129626",
+    "project_id": "mahasiswacrudfirebase-4333e",
+    "storage_bucket": "mahasiswacrudfirebase-4333e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757036129626:android:ca4edad5b823d11b9ba763",
+        "android_client_info": {
+          "package_name": "com.example.mahasiswa_crud_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBViJGnMqYjbnyYBd9zWXmqO40HQkp0shQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
